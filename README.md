@@ -10,7 +10,7 @@
 
 Brain tumors are among the serious neurological disorders that require accurate and timely diagnosis. Magnetic Resonance Imaging (MRI) plays an important role in identifying and classifying different types of brain tumors.
 
-This project proposes an intelligent brain tumor classification system using a hybrid architecture that combines **YOLOv11 Classification, Swin Transformer, and Quantum Machine Learning (QML)**.
+This project proposes an intelligent brain tumor classification system using a hybrid architecture that combines **YOLO26n Classification, Swin Transformer, and Quantum Machine Learning (QML)**.
 
 The proposed system aims to leverage the visual feature-learning capabilities of YOLOv11, the hierarchical feature extraction capabilities of Swin Transformer, and the quantum-based learning capabilities of a Quantum Neural Network (QNN).
 
@@ -28,7 +28,7 @@ The ultimate objective is to investigate whether integrating classical deep lear
 ## 🎯 Project Objectives
 
 - Develop an intelligent brain tumor classification system using MRI images.
-- Implement YOLOv11 Classification for visual feature learning.
+- Implement YOLO26n Classification for visual feature learning.
 - Integrate Swin Transformer for hierarchical feature extraction.
 - Incorporate a Quantum Neural Network for quantum-based feature learning.
 - Develop a hybrid feature fusion architecture.
@@ -49,7 +49,7 @@ The proposed architecture consists of five major stages:
             Data Preprocessing
                     |
                     v
-          YOLOv11 Classification
+          YOLO26n Classification
                     |
                     v
           Swin Transformer
@@ -78,7 +78,7 @@ The proposed architecture consists of five major stages:
 
 ### Architecture Components
 
-**1. YOLOv11 Classification**
+**1. YOLO26n Classification**
 
 - Learns visual representations from MRI images.
 - Serves as a classical deep learning component.
@@ -165,7 +165,7 @@ Dataset source and license details should be added here when confirmed.
 |---|---|
 | Python | Primary programming language |
 | PyTorch | Deep learning framework |
-| Ultralytics YOLOv11 | Image classification |
+| Ultralytics YOLO26n | Image classification |
 | Swin Transformer | Hierarchical feature extraction |
 | PennyLane | Quantum machine learning |
 | NumPy | Numerical computations |
@@ -183,7 +183,7 @@ The project follows these implementation stages:
 
 1. **Dataset Collection:** Organize MRI images into training, validation, and testing directories.
 2. **Data Preprocessing:** Resize images, normalize pixel values, and perform data augmentation.
-3. **YOLOv11 Classification:** Train and evaluate the YOLOv11 classification model.
+3. **YOLOv11 Classification:** Train and evaluate the YOLO26n classification model.
 4. **Swin Transformer:** Implement a pretrained Swin Transformer and fine-tune it for brain MRI classification.
 5. **Feature Extraction:** Extract feature representations from the YOLOv11 and Swin Transformer branches.
 6. **Feature Fusion:** Combine the extracted features and reduce their dimensionality.
@@ -221,7 +221,7 @@ The following models will be evaluated to understand the contribution of each ar
 | YOLOv11 Classification | Classical baseline |
 | Swin Transformer | Transformer baseline |
 | Swin Transformer + QNN | Hybrid quantum-classical baseline |
-| YOLOv11 + Swin Transformer + QNN | Proposed hybrid architecture |
+| YOLO26n + Swin Transformer + QNN | Proposed hybrid architecture |
 
 The comparison will help determine whether the integration of quantum machine learning provides measurable benefits over classical approaches.
 
@@ -239,7 +239,7 @@ Brain-Tumor-Detection/
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb
 │   ├── 02_preprocessing.ipynb
-│   ├── 03_yolov11_training.ipynb
+│   ├── 03_yolo26n_training.ipynb
 │   ├── 04_swin_transformer.ipynb
 │   ├── 05_feature_fusion.ipynb
 │   ├── 06_quantum_neural_network.ipynb
@@ -338,7 +338,7 @@ The expected outcomes of this project include:
 
 - A trained brain MRI classification model.
 - Classification of four brain MRI categories.
-- A hybrid YOLOv11, Swin Transformer, and Quantum Neural Network architecture.
+- A hybrid YOLO26n, Swin Transformer, and Quantum Neural Network architecture.
 - Comparative performance analysis between classical and hybrid models.
 - Visualization of model predictions and attention regions.
 - An experimental evaluation of quantum machine learning for medical image classification.
@@ -364,6 +364,6 @@ The expected outcomes of this project include:
 
 **Domain:** Artificial Intelligence | Deep Learning | Medical Image Analysis | Quantum Machine Learning
 
-**Framework:** YOLOv11 + Swin Transformer + Quantum Neural Network
+**Framework:** YOLO26n + Swin Transformer + Quantum Neural Network
 
 ---

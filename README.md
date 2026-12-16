@@ -12,7 +12,7 @@ Brain tumors are among the serious neurological disorders that require accurate 
 
 This project proposes an intelligent brain tumor classification system using a hybrid architecture that combines **YOLO26n Classification, Swin Transformer, and Quantum Machine Learning (QML)**.
 
-The proposed system aims to leverage the visual feature-learning capabilities of YOLOv11, the hierarchical feature extraction capabilities of Swin Transformer, and the quantum-based learning capabilities of a Quantum Neural Network (QNN).
+The proposed system aims to leverage the visual feature-learning capabilities of YOLO26n, the hierarchical feature extraction capabilities of Swin Transformer, and the quantum-based learning capabilities of a Quantum Neural Network (QNN).
 
 The model classifies brain MRI images into four categories:
 
@@ -92,7 +92,7 @@ The proposed architecture consists of five major stages:
 
 **3. Feature Fusion**
 
-- Combines relevant feature representations from the YOLOv11 and Swin Transformer branches.
+- Combines relevant feature representations from the YOLO26n and Swin Transformer branches.
 - Applies dimensionality reduction before quantum processing.
 
 **4. Quantum Neural Network (QNN)**
@@ -183,9 +183,9 @@ The project follows these implementation stages:
 
 1. **Dataset Collection:** Organize MRI images into training, validation, and testing directories.
 2. **Data Preprocessing:** Resize images, normalize pixel values, and perform data augmentation.
-3. **YOLOv11 Classification:** Train and evaluate the YOLO26n classification model.
+3. **YOLO26n Classification:** Train and evaluate the YOLO26n classification model.
 4. **Swin Transformer:** Implement a pretrained Swin Transformer and fine-tune it for brain MRI classification.
-5. **Feature Extraction:** Extract feature representations from the YOLOv11 and Swin Transformer branches.
+5. **Feature Extraction:** Extract feature representations from the YOLO26n and Swin Transformer branches.
 6. **Feature Fusion:** Combine the extracted features and reduce their dimensionality.
 7. **Quantum Neural Network:** Implement a parameterized quantum circuit using PennyLane.
 8. **Hybrid Model Training:** Train the integrated quantum-classical classification architecture.
@@ -218,7 +218,7 @@ The following models will be evaluated to understand the contribution of each ar
 
 | Model | Purpose |
 |---|---|
-| YOLOv11 Classification | Classical baseline |
+| YOLO26n Classification | Classical baseline |
 | Swin Transformer | Transformer baseline |
 | Swin Transformer + QNN | Hybrid quantum-classical baseline |
 | YOLO26n + Swin Transformer + QNN | Proposed hybrid architecture |

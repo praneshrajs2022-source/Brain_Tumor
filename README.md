@@ -1,4 +1,4 @@
-# 🧠 Explainable hybrid quantum transfer learning framework for MRI-based brain tumor detection and multi-class classification using YOLO26n and Swin transformer
+# 🧠 Explainable Hybrid Quantum Transfer Learning Framework for MRI-based Brain Tumor Detection and Multi-class Classification using YOLO26n and Swin Transformer
 
 <p align="center">
 

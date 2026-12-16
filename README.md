@@ -358,6 +358,8 @@ The expected outcomes of this project include:
 
 ## 👨‍💻 Author
 
+**Name:** Pranesh Raj S (22MIS0147)
+
 **Project:** Intelligent Brain Tumor Detection Using Hybrid Swin Transformer and Quantum Machine Learning
 
 **Domain:** Artificial Intelligence | Deep Learning | Medical Image Analysis | Quantum Machine Learning

@@ -116,6 +116,7 @@ The final classification layer predicts one of the four categories:
 ## 📂 Dataset
 
 The project uses a brain MRI image dataset containing four classification categories.
+https://www.kaggle.com/datasets/praneshrajs22mis0147/brain-tumor-mri-dataset-with-yolo-annotations
 
 ### Dataset Categories
 

@@ -1,4 +1,4 @@
-# 🧠 Intelligent Brain Tumor Detection Using Hybrid Swin Transformer and Quantum Machine Learning
+# 🧠 Explainable hybrid quantum transfer learning framework for MRI-based brain tumor detection and multi-class classification using YOLO26n and Swin transformer
 
 <p align="center">
 
